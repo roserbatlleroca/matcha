@@ -1,6 +1,6 @@
 <div align="center">
 
-# MATCHA: Music Attribute-based Triplet Comparison with Human Annotations
+# MATCHA: Musical Attribute-based Triplet Comparison with Human Annotations
 
 **Roser Batlle-Roca**<sup>1</sup>, **Woosung Choi**<sup>2</sup>, **Joan Serrà**<sup>2</sup>, **Fabio Morreale**<sup>2</sup>,<br> **Wei-Hsiang Liao**<sup>2</sup>,
 **Xavier Serra**<sup>1</sup>, **Emilia Gómez**<sup>1,3</sup>, **Yuki Mitsufuji**<sup>2,4</sup>
